@@ -1,0 +1,10 @@
+This repository contains the MIMIC-IV Clinical Database Demo dataset.
+
+- `README.md` - This file contains a description fo the files and structure of the repository.
+- `data/` - This directory contains the downloaded data files. 
+- `CONTEXT.md` This file contains the context of the data.
+
+
+## Data Download
+
+The MIMIC-IV Clinical Database Demo dataset was downloaded from PhysioNet: https://physionet.org/content/mimic-iv-demo/2.2/ 
